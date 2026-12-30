@@ -1,0 +1,17 @@
+{
+  "name": "SistemaDeLoja",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Loja": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "LojaServidor": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "LojaCliente": { "$path": "src/client" }
+      }
+    }
+  }
+}
